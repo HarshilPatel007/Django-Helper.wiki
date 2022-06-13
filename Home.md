@@ -4,3 +4,5 @@
 - Register selected models
 - Register all models
 - Insert selected model fields
+
+> **Wiki page is being updated...**
